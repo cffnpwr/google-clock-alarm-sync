@@ -1,0 +1,56 @@
+[settings]
+lockfile = true
+lockfile_platforms = ["macos-arm64", "linux-x64", "linux-arm64"]
+
+[tools]
+java = "temurin-21.0.13.1+2.0.LTS"
+android-sdk = "23.0"
+ktlint = "1.8.0"
+"aqua:numtide/treefmt" = "2.6.0"
+yamlfmt = "0.21.0"
+uv = "0.13.10"
+python = "3.15.2"
+yamllint = "1.38.0"
+"aqua:sharkdp/fd" = "10.5.2"
+
+[tasks.setup]
+description = "Record acceptance of the Android SDK license by installing platform-tools"
+run = "android sdk install platform-tools"
+
+[tasks.build]
+description = "Build the APKs of all build types"
+depends = ["build:debug"]
+
+[tasks."build:debug"]
+description = "Build the debug APK"
+run = "./gradlew assembleDebug"
+
+[tasks."install:debug"]
+description = "Build the debug APK and install it on the device connected via adb"
+run = "./gradlew installDebug"
+
+[tasks.fmt]
+description = "Format Kotlin and YAML"
+run = "treefmt"
+
+[tasks.lint]
+description = "Lint formatting, YAML, Kotlin and Android resources and code"
+depends = ["lint:format", "lint:yaml", "lint:kotlin", "lint:android"]
+
+[tasks."lint:format"]
+description = "Check that files are formatted"
+run = "treefmt --ci"
+
+[tasks."lint:yaml"]
+description = "Lint YAML"
+# .gitignoreに従うfdで対象のファイルを列挙
+run = "fd --hidden --exclude .git --type file --extension yaml --extension yml --exec-batch yamllint"
+
+[tasks."lint:kotlin"]
+description = "Lint Kotlin"
+# .gitignoreに従うfdで対象のファイルを列挙
+run = "fd --hidden --exclude .git --type file --extension kt --extension kts --exec-batch ktlint"
+
+[tasks."lint:android"]
+description = "Run Android Lint"
+run = "./gradlew lint"
