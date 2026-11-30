@@ -1,0 +1,11 @@
+# 対象外のファイルごとに警告が出るため、ログの水準をinfoにする
+on-unmatched = "info"
+
+[formatter.kotlin]
+command = "ktlint"
+options = ["--format"]
+includes = ["*.kt", "*.kts"]
+
+[formatter.yaml]
+command = "yamlfmt"
+includes = ["*.yaml", "*.yml"]

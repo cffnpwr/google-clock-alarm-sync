@@ -1,0 +1,15 @@
+name: commitlint
+on:
+  pull_request:
+    branches:
+      - main
+concurrency:
+  group: ${{ github.workflow_ref }}-${{ github.event.number }}
+  cancel-in-progress: true
+permissions: {}
+jobs:
+  commitlint:
+    uses: cffnpwr/actions/.github/workflows/commitlint.yaml@cf171caf909f9592e5f680921f7aeafd21995910 # main
+    permissions:
+      contents: read
+      actions: read

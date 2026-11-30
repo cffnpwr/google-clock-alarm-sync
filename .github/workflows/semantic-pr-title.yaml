@@ -1,0 +1,12 @@
+name: Semantic PR title
+on:
+  pull_request:
+    branches:
+      - main
+    types: [opened, edited, reopened, synchronize]
+permissions: {}
+jobs:
+  semantic-pr-title:
+    permissions:
+      pull-requests: read
+    uses: cffnpwr/actions/.github/workflows/semantic-pr-title.yaml@cf171caf909f9592e5f680921f7aeafd21995910 # main
