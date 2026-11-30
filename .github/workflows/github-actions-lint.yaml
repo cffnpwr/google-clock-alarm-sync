@@ -1,0 +1,19 @@
+name: GitHub Actions Lint
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/*"
+concurrency:
+  group: ${{ github.workflow_ref }}-${{ github.ref }}
+  cancel-in-progress: true
+permissions: {}
+jobs:
+  lint:
+    uses: cffnpwr/actions/.github/workflows/github-actions-lint.yaml@cf171caf909f9592e5f680921f7aeafd21995910 # main
+    permissions:
+      contents: read
