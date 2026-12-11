@@ -83,26 +83,27 @@ checksum = "sha256:48067f2b7c958ed104a9d8a5749be7d25220b0a356b4d2d1bcfaab3e16ad0
 url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.13.1_2.tar.gz"
 
 [[tools.ktlint]]
-version = "1.8.0"
+version = "2.0.0"
 backend = "aqua:ktlint/ktlint"
-specifiers = ["1.8.0"]
+specifiers = ["2.0.0"]
 
 [tools.ktlint."platforms.linux-arm64"]
-checksum = "sha256:3722801dd119b96a2fbeda0b9d66f173994f249998c87bcf2274b51977aa8f77"
+checksum = "sha256:e3d007d6140127f5323a9c8ddc619ce95ababab3868f87998371cef75ee3b1f6"
 checksum_source = "mise-versions"
-url = "https://github.com/ktlint/ktlint/releases/download/1.8.0/ktlint-1.8.0.zip"
-url_api = "https://api.github.com/repos/ktlint/ktlint/releases/assets/316074523"
+url = "https://github.com/ktlint/ktlint/releases/download/2.0.0/ktlint-2.0.0.zip"
+url_api = "https://api.github.com/repos/ktlint/ktlint/releases/assets/847004919"
 
 [tools.ktlint."platforms.linux-x64"]
-checksum = "sha256:3722801dd119b96a2fbeda0b9d66f173994f249998c87bcf2274b51977aa8f77"
+checksum = "sha256:e3d007d6140127f5323a9c8ddc619ce95ababab3868f87998371cef75ee3b1f6"
 checksum_source = "mise-versions"
-url = "https://github.com/ktlint/ktlint/releases/download/1.8.0/ktlint-1.8.0.zip"
-url_api = "https://api.github.com/repos/ktlint/ktlint/releases/assets/316074523"
+url = "https://github.com/ktlint/ktlint/releases/download/2.0.0/ktlint-2.0.0.zip"
+url_api = "https://api.github.com/repos/ktlint/ktlint/releases/assets/847004919"
 
 [tools.ktlint."platforms.macos-arm64"]
-checksum = "sha256:3722801dd119b96a2fbeda0b9d66f173994f249998c87bcf2274b51977aa8f77"
-url = "https://github.com/ktlint/ktlint/releases/download/1.8.0/ktlint-1.8.0.zip"
-url_api = "https://api.github.com/repos/ktlint/ktlint/releases/assets/316074523"
+checksum = "sha256:e3d007d6140127f5323a9c8ddc619ce95ababab3868f87998371cef75ee3b1f6"
+checksum_source = "mise-versions"
+url = "https://github.com/ktlint/ktlint/releases/download/2.0.0/ktlint-2.0.0.zip"
+url_api = "https://api.github.com/repos/ktlint/ktlint/releases/assets/847004919"
 
 [[tools.python]]
 version = "3.15.2"
