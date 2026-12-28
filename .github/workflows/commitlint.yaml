@@ -9,7 +9,7 @@ concurrency:
 permissions: {}
 jobs:
   commitlint:
-    uses: cffnpwr/actions/.github/workflows/commitlint.yaml@03ec4063f317369c85ea2b657edd946e2e69757a # main
+    uses: cffnpwr/actions/.github/workflows/commitlint.yaml@b4c75f9a127fba82e62157c7ede8dfad6a552e93 # main
     permissions:
       contents: read
       actions: read
