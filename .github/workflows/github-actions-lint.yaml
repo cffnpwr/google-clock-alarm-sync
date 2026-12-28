@@ -14,6 +14,6 @@ concurrency:
 permissions: {}
 jobs:
   lint:
-    uses: cffnpwr/actions/.github/workflows/github-actions-lint.yaml@b2dc8a2ff53359f26d541cc1da760dd131ac4fd3 # main
+    uses: cffnpwr/actions/.github/workflows/github-actions-lint.yaml@03ec4063f317369c85ea2b657edd946e2e69757a # main
     permissions:
       contents: read
